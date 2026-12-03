@@ -211,7 +211,7 @@ cargo run --release</code><button class="btn small copy-btn" type="button" data-
     <div class="wrap split">
       <header><span class="idx"><b>06</b>FAQ</span><h2 id="faq-h">Questions</h2></header>
       <div class="disclose" data-exclusive>
-        <details><summary>Is my paper kept private?</summary><div><p>fyrno7 only talks to the model server you configure, which normally runs on your own computer. There are no accounts, no analytics and no cloud calls. If you point it at a remote server, the text goes there.</p></div></details>
+        <details><summary>Is my paper kept private?</summary><div><p>fyrno7 only talks to the model server you configure, which normally runs on your own computer. The app has no accounts, no analytics and no cloud calls. If you point it at a remote server, the text goes there.</p></div></details>
         <details><summary>Do I have to use Gemma?</summary><div><p>No. Gemma 3 is a good default, and any chat model behind an OpenAI compatible endpoint works. Larger models usually give sharper annotations.</p></div></details>
         <details><summary>What hardware do I need?</summary><div><p>That depends on the model you choose. Small quantised models of about 4B parameters run on most recent laptops. 12B and 27B models want a capable GPU or plenty of memory. fyrno7 itself is light.</p></div></details>
         <details><summary>How long does a paper take?</summary><div><p>It depends on your model and hardware. The paper is processed in chunks, and a progress bar shows a percentage and a time estimate. You can cancel at any time, and a chunk that fails only costs you that chunk.</p></div></details>
@@ -251,5 +251,6 @@ cargo run --release</code><button class="btn small copy-btn" type="button" data-
 </footer>
 
 <script src="main.js"></script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a808ea624e0542bf9f2be4f0a984ba59"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
